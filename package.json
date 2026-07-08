@@ -1,0 +1,36 @@
+{
+  "name": "vaultdrop-backend",
+  "version": "1.0.0",
+  "description": "VaultDrop — live vintage fashion & furniture auction platform backend (Railway)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node migrations/run.js",
+    "seed": "node scripts/seed.js",
+    "worker:expiry": "node scripts/free-tier-expiry-worker.js",
+    "postinstall": "echo 'VaultDrop backend installed'"
+  },
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "pino": "^9.5.0",
+    "pino-http": "^10.3.0",
+    "stripe": "^17.5.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "pino-pretty": "^13.0.0"
+  }
+}

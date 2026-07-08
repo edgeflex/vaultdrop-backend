@@ -1,0 +1,9 @@
+# nixpacks.toml — pin Node 20 for Railway's Nixpacks builder
+[phases.setup]
+nixPkgs = ["nodejs_20"]
+
+[phases.install]
+cmds = ["npm ci --omit=dev || npm install --omit=dev"]
+
+[start]
+cmd = "npm start"
